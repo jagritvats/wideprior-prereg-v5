@@ -3,7 +3,8 @@
  "title": "wideprior plan v5: pre-registered Gaia DR4 wide-binary test of gravity (freeze prereg-v5)",
  "creators": [
   {
-   "name": "Vats, Jagrit"
+   "name": "Vats, Jagrit",
+   "orcid": "0009-0007-6256-031X"
   }
  ],
  "description": "<p>Pre-registration (plan v5) of a wide-binary test of Newtonian versus MOND-like gravity with Gaia Data Release 4, frozen on 2026-11-30T08:15:10Z UTC, before the DR4 release (2026-12-02). The archive is the git tree at tag <code>prereg-v5</code> (commit d14f96646f8e9b2d64ca8768b7e1313b54b28af9). It contains the plan (<code>PREREG.md</code>), the DR3 and DR4 configurations, the registered pre-freeze inputs and the complete analysis code.</p><p><code>FREEZE_MANIFEST.json</code> lists SHA-256 hashes (after CRLF to LF normalisation) of 121 files and the plan hashes of 2 configurations. Their combined hash is freeze_sha256 = ef161085978295fa6e2bbae6ab2497891d6d030c946ffcdefe110468908bf0db.</p><p>The plan specifies a per-system hierarchical forward model of projected relative velocities, with hidden companions predicted from field multiplicity and a Gaia detectability model, a model-agnostic velocity boost per acceleration bin, QUMOND templates, simulation-based calibration and pre-specified decision and robustness rules. Gaia DR3 results of earlier plans were known when v5 was designed; DR4 is the blind test. Verification: <code>wideprior verify</code>.</p>",
